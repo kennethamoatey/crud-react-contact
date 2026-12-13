@@ -1,0 +1,7 @@
+.container{
+    display:grid;
+    justify-content:center;
+    place-items:center;
+    min-height:100vh;
+
+}
